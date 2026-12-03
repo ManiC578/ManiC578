@@ -46,9 +46,4 @@ I enjoy building projects that combine logic, design, and creativity.
 
 ---
 
-### ✨ Fun Fact  
-> "Every great coder was once a beginner who never gave up."
-
----
-
 ⭐️ From [**ManiC578**](https://github.com/ManiC578)
